@@ -1,0 +1,2395 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>24/7 Emergency Mechanic — Fast Auto Repair Dubai</title>
+    <meta name="description"
+        content="24/7 Emergency Mechanic Dubai — Fast, reliable auto repair. Call now for same-day service, towing, and free diagnostics." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@600;700;800&family=Tajawal:wght@400;500;700;800&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --orange: #FF5500;
+            --orange-bright: #FF6B1A;
+            --orange-dark: #CC4400;
+            --bg-dark: #0E0E0E;
+            --bg-card: #161616;
+            --bg-card2: #1C1C1C;
+            --text-primary: #F5F0EB;
+            --text-muted: #9A9088;
+            --border: #2A2A2A;
+            --yellow: #FFB800;
+            --wa-green: #25D366;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            font-family: 'Barlow', sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        body.is-arabic {
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+            opacity: .5;
+        }
+
+        /* i18n */
+        .ar {
+            display: none;
+        }
+
+        body.is-arabic .ar {
+            display: inherit;
+        }
+
+        body.is-arabic .en {
+            display: none;
+        }
+
+        /* RTL tweaks */
+        body.is-arabic .hero-content,
+        body.is-arabic .section-sub,
+        body.is-arabic .service-desc,
+        body.is-arabic .badge-sub,
+        body.is-arabic .footer-tagline {
+            text-align: right;
+        }
+
+        body.is-arabic .hero-badge,
+        body.is-arabic .trust-item,
+        body.is-arabic .booking-info-badge,
+        body.is-arabic .reviewer {
+            flex-direction: row-reverse;
+        }
+
+        body.is-arabic .btn-primary,
+        body.is-arabic .btn-secondary {
+            flex-direction: row-reverse;
+        }
+
+        body.is-arabic .service-price,
+        body.is-arabic .form-group label,
+        body.is-arabic .footer-heading {
+            text-align: right;
+        }
+
+        body.is-arabic .footer-links {
+            align-items: flex-end;
+        }
+
+        body.is-arabic .form-group input,
+        body.is-arabic .form-group select,
+        body.is-arabic .form-group textarea {
+            text-align: right;
+        }
+
+        body.is-arabic .form-group select {
+            background-position: left .9rem center;
+            padding-right: .9rem;
+            padding-left: 2.2rem;
+        }
+
+        /* Lang btn */
+        .lang-btn {
+            background: rgba(255, 85, 0, .12);
+            border: 1.5px solid rgba(255, 85, 0, .35);
+            color: var(--orange);
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: .82rem;
+            letter-spacing: .06em;
+            padding: .35rem .75rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all .2s;
+            white-space: nowrap;
+        }
+
+        .lang-btn:hover {
+            background: rgba(255, 85, 0, .2);
+        }
+
+        /* Sticky bar */
+        .sticky-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 999;
+            background: var(--orange);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: .8rem;
+            padding: .6rem 1rem;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: .9rem;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+        }
+
+        body.is-arabic .sticky-bar {
+            font-family: 'Tajawal', sans-serif;
+            flex-direction: row-reverse;
+        }
+
+        .pulse-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: #fff;
+            flex-shrink: 0;
+            animation: pdot 1.5s ease-in-out infinite;
+        }
+
+        @keyframes pdot {
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1)
+            }
+
+            50% {
+                opacity: .5;
+                transform: scale(.7)
+            }
+        }
+
+        .sticky-bar a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 800;
+        }
+
+        /* Nav */
+        nav {
+            position: fixed;
+            top: 36px;
+            left: 0;
+            right: 0;
+            z-index: 998;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: .85rem 1.5rem;
+            background: rgba(14, 14, 14, .93);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            transition: all .3s;
+        }
+
+        .nav-logo {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 1.45rem;
+            letter-spacing: .06em;
+            line-height: 1;
+        }
+
+        body.is-arabic .nav-logo {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 800;
+            font-size: 1.1rem;
+        }
+
+        .nav-logo span {
+            color: var(--orange);
+        }
+
+        .nav-links {
+            display: none;
+            gap: 1.8rem;
+            list-style: none;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 600;
+            font-size: .88rem;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+        }
+
+        body.is-arabic .nav-links {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+            font-size: .95rem;
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color .2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--orange);
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: .8rem;
+        }
+
+        .nav-cta {
+            background: var(--orange);
+            color: #fff !important;
+            padding: .4rem 1rem;
+            border-radius: 3px;
+            text-decoration: none;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: .88rem;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            transition: background .2s;
+        }
+
+        body.is-arabic .nav-cta {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+        }
+
+        .nav-cta:hover {
+            background: var(--orange-bright) !important;
+        }
+
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 4px;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--text-primary);
+            border-radius: 2px;
+            transition: all .3s;
+        }
+
+        .mobile-menu {
+            position: fixed;
+            inset: 0;
+            background: rgba(14, 14, 14, .98);
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2.2rem;
+            transform: translateX(100%);
+            transition: transform .4s cubic-bezier(.77, 0, .18, 1);
+        }
+
+        body.is-arabic .mobile-menu {
+            transform: translateX(-100%);
+        }
+
+        .mobile-menu.open {
+            transform: translateX(0) !important;
+        }
+
+        .mobile-menu a {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 2.4rem;
+            letter-spacing: .06em;
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: color .2s;
+        }
+
+        body.is-arabic .mobile-menu a {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 800;
+            font-size: 1.8rem;
+        }
+
+        .mobile-menu a:hover {
+            color: var(--orange);
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 5.2rem;
+            right: 1.5rem;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--text-muted);
+        }
+
+        body.is-arabic .close-btn {
+            right: auto;
+            left: 1.5rem;
+        }
+
+        @media(min-width:768px) {
+            nav {
+                padding: .85rem 3rem;
+            }
+
+            .nav-links {
+                display: flex;
+            }
+
+            .hamburger {
+                display: none;
+            }
+        }
+
+        @media(min-width:1024px) {
+            nav {
+                padding: .85rem 5rem;
+            }
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            min-height: 100svh;
+            padding-top: 36px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(14, 14, 14, .3) 0%, rgba(14, 14, 14, .7) 60%, #0E0E0E 100%), url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1600&q=80&auto=format&fit=crop') center/cover no-repeat;
+            z-index: 0;
+        }
+
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 80% 40%, rgba(255, 85, 0, .12) 0%, transparent 65%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 0 1.5rem 4rem;
+            max-width: 720px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: .5rem;
+            background: rgba(255, 85, 0, .15);
+            border: 1px solid rgba(255, 85, 0, .4);
+            color: var(--orange-bright);
+            padding: .35rem .9rem;
+            border-radius: 3px;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: .78rem;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            margin-bottom: 1.2rem;
+        }
+
+        body.is-arabic .hero-badge {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+            font-size: .9rem;
+        }
+
+        .hero h1 {
+            font-family: 'Bebas Neue', cursive;
+            font-size: clamp(3rem, 12vw, 6.5rem);
+            line-height: .95;
+            letter-spacing: .02em;
+            margin-bottom: 1.2rem;
+        }
+
+        body.is-arabic .hero h1 {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 800;
+            font-size: clamp(2.2rem, 8vw, 4.5rem);
+            line-height: 1.2;
+        }
+
+        .hero h1 em {
+            font-style: normal;
+            color: var(--orange);
+            display: block;
+        }
+
+        .hero p {
+            color: rgba(245, 240, 235, .75);
+            font-size: 1.05rem;
+            max-width: 480px;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: .85rem;
+            max-width: 360px;
+        }
+
+        .btn-primary {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: .6rem;
+            background: var(--orange);
+            color: #fff;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            padding: 1rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: background .2s, transform .15s;
+            width: 100%;
+        }
+
+        body.is-arabic .btn-primary {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+        }
+
+        .btn-primary:hover {
+            background: var(--orange-bright);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: .6rem;
+            background: transparent;
+            color: var(--text-primary);
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            padding: .95rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            border: 1.5px solid var(--border);
+            cursor: pointer;
+            transition: all .2s;
+            width: 100%;
+        }
+
+        body.is-arabic .btn-secondary {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--orange);
+            color: var(--orange);
+            transform: translateY(-2px);
+        }
+
+        .hero-stats {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            border-top: 1px solid var(--border);
+        }
+
+        .hero-stat {
+            padding: 1.2rem 1rem;
+            border-right: 1px solid var(--border);
+            text-align: center;
+        }
+
+        .hero-stat:last-child {
+            border-right: none;
+        }
+
+        .hero-stat-num {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 1.9rem;
+            color: var(--orange);
+            line-height: 1;
+        }
+
+        .hero-stat-label {
+            font-size: .68rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 600;
+            margin-top: .2rem;
+        }
+
+        body.is-arabic .hero-stat-label {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+            font-size: .78rem;
+        }
+
+        @media(min-width:768px) {
+            .hero-content {
+                padding: 0 3rem 5rem;
+            }
+
+            .hero-buttons {
+                flex-direction: row;
+                max-width: 520px;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                width: auto;
+                padding: 1rem 2rem;
+            }
+
+            .hero-stat {
+                padding: 1.5rem 2rem;
+            }
+
+            .hero-stat-num {
+                font-size: 2.4rem;
+            }
+        }
+
+        /* Shared */
+        section {
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-pad {
+            padding: 5rem 1.5rem;
+        }
+
+        .section-label {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: .75rem;
+            letter-spacing: .15em;
+            text-transform: uppercase;
+            color: var(--orange);
+            margin-bottom: .75rem;
+        }
+
+        body.is-arabic .section-label {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+            font-size: .88rem;
+        }
+
+        .section-title {
+            font-family: 'Bebas Neue', cursive;
+            font-size: clamp(2.2rem, 6vw, 3.8rem);
+            line-height: 1;
+            letter-spacing: .02em;
+        }
+
+        body.is-arabic .section-title {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 800;
+            font-size: clamp(1.8rem, 5vw, 3rem);
+            line-height: 1.3;
+        }
+
+        .section-sub {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-top: .75rem;
+            max-width: 520px;
+            line-height: 1.7;
+        }
+
+        @media(min-width:768px) {
+            .section-pad {
+                padding: 6rem 3rem;
+            }
+        }
+
+        @media(min-width:1024px) {
+            .section-pad {
+                padding: 7rem 5rem;
+            }
+        }
+
+        /* Trust strip */
+        .trust-strip {
+            background: var(--bg-card);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            padding: 1.4rem 0;
+            overflow: hidden;
+        }
+
+        .trust-track {
+            display: flex;
+            gap: 2.5rem;
+            animation: marquee 24s linear infinite;
+            width: max-content;
+        }
+
+        body.is-arabic .trust-track {
+            animation: marquee-rtl 24s linear infinite;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: .6rem;
+            white-space: nowrap;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 600;
+            font-size: .83rem;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+
+        body.is-arabic .trust-item {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+            font-size: .9rem;
+        }
+
+        .trust-item svg {
+            color: var(--orange);
+            flex-shrink: 0;
+        }
+
+        @keyframes marquee {
+            0% {
+                transform: translateX(0)
+            }
+
+            100% {
+                transform: translateX(-50%)
+            }
+        }
+
+        @keyframes marquee-rtl {
+            0% {
+                transform: translateX(0)
+            }
+
+            100% {
+                transform: translateX(50%)
+            }
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1px;
+            background: var(--border);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            overflow: hidden;
+            margin-top: 3rem;
+        }
+
+        @media(min-width:640px) {
+            .services-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media(min-width:1024px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .service-card {
+            position: relative;
+            overflow: hidden;
+            background: var(--bg-card);
+            cursor: default;
+        }
+
+        .service-card-bg {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            opacity: .13;
+            transition: opacity .4s ease;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--orange);
+            transition: width .35s ease;
+            z-index: 2;
+        }
+
+        .service-card:hover .service-card-bg {
+            opacity: .26;
+        }
+
+        .service-card:hover {
+            background: var(--bg-card2);
+        }
+
+        .service-card:hover::before {
+            width: 100%;
+        }
+
+        .service-card-content {
+            position: relative;
+            z-index: 1;
+            padding: 2rem 1.8rem;
+        }
+
+        .service-icon {
+            width: 46px;
+            height: 46px;
+            background: rgba(255, 85, 0, .1);
+            border: 1px solid rgba(255, 85, 0, .25);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.1rem;
+        }
+
+        .service-icon svg {
+            color: var(--orange);
+        }
+
+        .service-name {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 1.12rem;
+            letter-spacing: .02em;
+            color: var(--text-primary);
+            margin-bottom: .5rem;
+        }
+
+        body.is-arabic .service-name {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 800;
+            font-size: 1.1rem;
+        }
+
+        .service-desc {
+            font-size: .87rem;
+            color: var(--text-muted);
+            line-height: 1.65;
+        }
+
+        body.is-arabic .service-desc {
+            font-size: .92rem;
+        }
+
+        .service-price {
+            margin-top: 1.2rem;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: .8rem;
+            font-weight: 700;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            color: var(--orange);
+        }
+
+        body.is-arabic .service-price {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+            font-size: .88rem;
+            text-align: right;
+        }
+
+        /* Why Us */
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        @media(min-width:640px) {
+            .why-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media(min-width:1024px) {
+            .why-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .why-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 1.8rem 1.5rem;
+            text-align: center;
+        }
+
+        .why-num {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 2.8rem;
+            color: var(--orange);
+            line-height: 1;
+            margin-bottom: .5rem;
+        }
+
+        .why-label {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: .03em;
+            color: var(--text-primary);
+            margin-bottom: .4rem;
+        }
+
+        body.is-arabic .why-label {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+        }
+
+        .why-sub {
+            font-size: .82rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        body.is-arabic .why-sub {
+            font-size: .9rem;
+        }
+
+        /* Reviews */
+        .reviews-section {
+            background: var(--bg-card);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.2rem;
+            margin-top: 3rem;
+        }
+
+        @media(min-width:768px) {
+            .reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(min-width:1024px) {
+            .reviews-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .review-card {
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 1.6rem;
+        }
+
+        .stars {
+            color: var(--yellow);
+            font-size: .9rem;
+            letter-spacing: 2px;
+            margin-bottom: 1rem;
+        }
+
+        .review-text {
+            font-size: .91rem;
+            color: rgba(245, 240, 235, .8);
+            line-height: 1.7;
+            margin-bottom: 1.2rem;
+            font-style: italic;
+        }
+
+        body.is-arabic .review-text {
+            font-style: normal;
+            text-align: right;
+        }
+
+        .reviewer {
+            display: flex;
+            align-items: center;
+            gap: .7rem;
+        }
+
+        .reviewer-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--orange);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 800;
+            font-size: .85rem;
+            color: #fff;
+            flex-shrink: 0;
+        }
+
+        .reviewer-name {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: .95rem;
+            color: var(--text-primary);
+        }
+
+        body.is-arabic .reviewer-name {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+        }
+
+        .reviewer-meta {
+            font-size: .73rem;
+            color: var(--text-muted);
+        }
+
+        /* Booking */
+        .booking-section {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .booking-section::before {
+            content: '';
+            position: absolute;
+            top: -40%;
+            right: -20%;
+            width: 60vw;
+            height: 60vw;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 85, 0, .07) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .booking-inner {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        @media(min-width:1024px) {
+            .booking-inner {
+                grid-template-columns: 1fr 1fr;
+                gap: 5rem;
+                align-items: start;
+            }
+        }
+
+        .booking-info-badge {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.2rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            margin-top: 1.5rem;
+        }
+
+        .badge-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 5px;
+            background: rgba(255, 85, 0, .1);
+            border: 1px solid rgba(255, 85, 0, .2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .badge-icon svg {
+            color: var(--orange);
+        }
+
+        .badge-label {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: .95rem;
+            color: var(--text-primary);
+            margin-bottom: .2rem;
+        }
+
+        body.is-arabic .badge-label {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+        }
+
+        .badge-sub {
+            font-size: .82rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+        }
+
+        body.is-arabic .badge-sub {
+            font-size: .9rem;
+        }
+
+        .booking-form {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 2rem 1.5rem;
+        }
+
+        @media(min-width:768px) {
+            .booking-form {
+                padding: 2.5rem 2rem;
+            }
+        }
+
+        .form-title {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 1.8rem;
+            letter-spacing: .03em;
+            margin-bottom: .4rem;
+        }
+
+        body.is-arabic .form-title {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            text-align: right;
+        }
+
+        .form-sub {
+            font-size: .85rem;
+            color: var(--text-muted);
+            margin-bottom: 1.8rem;
+        }
+
+        body.is-arabic .form-sub {
+            text-align: right;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        @media(min-width:500px) {
+            .form-row.two-col {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: .4rem;
+        }
+
+        .form-group label {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 600;
+            font-size: .78rem;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+
+        body.is-arabic .form-group label {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+            font-size: .88rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            background: var(--bg-dark);
+            border: 1.5px solid var(--border);
+            border-radius: 4px;
+            padding: .75rem .9rem;
+            color: var(--text-primary);
+            font-family: 'Barlow', sans-serif;
+            font-size: .95rem;
+            outline: none;
+            transition: border-color .2s;
+            -webkit-appearance: none;
+            appearance: none;
+            width: 100%;
+        }
+
+        body.is-arabic .form-group input,
+        body.is-arabic .form-group select,
+        body.is-arabic .form-group textarea {
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .form-group select {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%239A9088' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right .9rem center;
+            padding-right: 2.2rem;
+        }
+
+        body.is-arabic .form-group select {
+            background-position: left .9rem center;
+            padding-right: .9rem;
+            padding-left: 2.2rem;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--orange);
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #4a4540;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 90px;
+        }
+
+        .form-submit {
+            margin-top: 1.2rem;
+            display: flex;
+            flex-direction: column;
+            gap: .8rem;
+        }
+
+        .btn-form {
+            background: var(--orange);
+            color: #fff;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 1.05rem;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background .2s, transform .15s;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: .5rem;
+        }
+
+        body.is-arabic .btn-form {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+        }
+
+        .btn-form:hover {
+            background: var(--orange-bright);
+            transform: translateY(-1px);
+        }
+
+        .form-privacy {
+            font-size: .75rem;
+            color: var(--text-muted);
+            text-align: center;
+        }
+
+        .form-success {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem 0;
+            gap: 1rem;
+        }
+
+        .form-success.show {
+            display: flex;
+        }
+
+        .success-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: rgba(37, 211, 102, .1);
+            border: 2px solid var(--wa-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .success-title {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 1.8rem;
+        }
+
+        body.is-arabic .success-title {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 800;
+        }
+
+        .success-sub {
+            font-size: .9rem;
+            color: var(--text-muted);
+        }
+
+        /* Guarantee */
+        .guarantee {
+            background: var(--orange);
+            padding: 3rem 1.5rem;
+            text-align: center;
+        }
+
+        .guarantee h2 {
+            font-family: 'Bebas Neue', cursive;
+            font-size: clamp(1.8rem, 5.5vw, 2.8rem);
+            color: #fff;
+            letter-spacing: .03em;
+            margin-bottom: .6rem;
+        }
+
+        body.is-arabic .guarantee h2 {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 800;
+        }
+
+        .guarantee p {
+            font-size: .95rem;
+            color: rgba(255, 255, 255, .85);
+            max-width: 500px;
+            margin: 0 auto 1.8rem;
+        }
+
+        .guarantee a {
+            display: inline-flex;
+            align-items: center;
+            gap: .5rem;
+            background: #fff;
+            color: var(--orange-dark);
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 800;
+            font-size: 1rem;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            padding: .85rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: transform .15s;
+        }
+
+        body.is-arabic .guarantee a {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+        }
+
+        .guarantee a:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background: #080808;
+            border-top: 1px solid var(--border);
+            padding: 3rem 1.5rem 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        @media(min-width:640px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media(min-width:1024px) {
+            .footer-grid {
+                grid-template-columns: 2fr 1fr 1fr 1fr;
+            }
+        }
+
+        .footer-logo {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 1.45rem;
+            letter-spacing: .06em;
+            margin-bottom: .8rem;
+        }
+
+        body.is-arabic .footer-logo {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 800;
+            font-size: 1.15rem;
+        }
+
+        .footer-logo span {
+            color: var(--orange);
+        }
+
+        .footer-tagline {
+            font-size: .85rem;
+            color: var(--text-muted);
+            max-width: 240px;
+            line-height: 1.65;
+        }
+
+        .footer-heading {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: .72rem;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        body.is-arabic .footer-heading {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+            font-size: .88rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: .55rem;
+        }
+
+        .footer-links a {
+            text-decoration: none;
+            font-size: .88rem;
+            color: rgba(245, 240, 235, .6);
+            transition: color .2s;
+        }
+
+        body.is-arabic .footer-links a {
+            font-family: 'Tajawal', sans-serif;
+            font-size: .95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--orange);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--border);
+            padding-top: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: .75rem;
+        }
+
+        @media(min-width:640px) {
+            .footer-bottom {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+            }
+        }
+
+        .footer-copy {
+            font-size: .78rem;
+            color: var(--text-muted);
+        }
+
+        @media(min-width:768px) {
+            footer {
+                padding: 4rem 3rem 2rem;
+            }
+        }
+
+        @media(min-width:1024px) {
+            footer {
+                padding: 5rem 5rem 2.5rem;
+            }
+        }
+
+        /* Scroll reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity .6s ease, transform .6s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 {
+            transition-delay: .1s;
+        }
+
+        .reveal-delay-2 {
+            transition-delay: .2s;
+        }
+
+        .reveal-delay-3 {
+            transition-delay: .3s;
+        }
+
+        /* WhatsApp float button (mobile) */
+        .wa-float {
+            position: fixed;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            z-index: 997;
+            display: flex;
+            align-items: center;
+            gap: .55rem;
+            background: var(--wa-green);
+            color: #fff;
+            text-decoration: none;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: .95rem;
+            letter-spacing: .04em;
+            padding: .8rem 1.3rem;
+            border-radius: 50px;
+            box-shadow: 0 4px 24px rgba(37, 211, 102, .45);
+            transition: all .2s;
+        }
+
+        body.is-arabic .wa-float {
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0;
+            right: auto;
+            left: 1.5rem;
+        }
+
+        .wa-float:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, .6);
+        }
+
+        @media(min-width:768px) {
+            .wa-float {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Sticky Bar -->
+    <div class="sticky-bar">
+        <div class="pulse-dot"></div>
+        <span class="en">🔧 Emergency Line — Available Right Now</span>
+        <span class="ar">🔧 خط الطوارئ — متاح الآن</span>
+        <a href="https://wa.me/923295065343" target="_blank" rel="noopener">+971 4 234 5678</a>
+    </div>
+
+    <!-- Nav -->
+    <nav id="mainNav">
+        <div class="nav-logo">
+            <span class="en">24/7 <span>Emergency</span> Mechanic</span>
+            <span class="ar">ميكانيكي <span>طوارئ</span> ٢٤/٧</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#services"><span class="en">Services</span><span class="ar">خدماتنا</span></a></li>
+            <li><a href="#why-us"><span class="en">Why Us</span><span class="ar">لماذا نحن</span></a></li>
+            <li><a href="#reviews"><span class="en">Reviews</span><span class="ar">التقييمات</span></a></li>
+            <li><a href="#booking" class="nav-cta"><span class="en">Book Now</span><span class="ar">احجز الآن</span></a>
+            </li>
+        </ul>
+        <div class="nav-right">
+            <button class="lang-btn" id="langToggle" onclick="toggleLang()">عربي</button>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <span class="close-btn" id="closeMenu">✕</span>
+        <a href="#services" class="mnl"><span class="en">Services</span><span class="ar">خدماتنا</span></a>
+        <a href="#why-us" class="mnl"><span class="en">Why Us</span><span class="ar">لماذا نحن</span></a>
+        <a href="#reviews" class="mnl"><span class="en">Reviews</span><span class="ar">التقييمات</span></a>
+        <a href="#booking" class="mnl" style="color:var(--orange)"><span class="en">Book Now</span><span class="ar">احجز
+                الآن</span></a>
+        <a href="https://wa.me/923295065343" target="_blank" rel="noopener"
+            style="font-size:1.2rem;color:#25D366;display:flex;align-items:center;gap:.6rem;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            WhatsApp
+        </a>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor">
+                    <circle cx="4" cy="4" r="4" />
+                </svg>
+                <span class="en">Open Now — Same-Day Service Available</span>
+                <span class="ar">مفتوح الآن — خدمة في نفس اليوم</span>
+            </div>
+            <h1>
+                <span class="en">We Fix It Fast.<br /><em>Or It's Free.</em></span>
+                <span class="ar" style="display:block">نصلح سيارتك بسرعة.<br /><em>أو الخدمة مجاناً.</em></span>
+            </h1>
+            <p>
+                <span class="en">Your trusted emergency auto repair team in Dubai. Available 24/7, 365 days a year. From
+                    flat tires to engine trouble — we come to you or get you in today.</span>
+                <span class="ar">فريق إصلاح السيارات الطارئ الموثوق في دبي. متاح على مدار الساعة ٣٦٥ يوماً. من الإطارات
+                    المثقوبة إلى أعطال المحرك — نأتي إليك أو نستقبلك اليوم.</span>
+            </p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/923295065343" target="_blank" rel="noopener" class="btn-primary">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                    <span class="en">WhatsApp — Free Quote</span>
+                    <span class="ar">واتساب — عرض مجاني</span>
+                </a>
+                <a href="#booking" class="btn-secondary">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" />
+                        <line x1="16" y1="2" x2="16" y2="6" />
+                        <line x1="8" y1="2" x2="8" y2="6" />
+                        <line x1="3" y1="10" x2="21" y2="10" />
+                    </svg>
+                    <span class="en">Schedule Service</span>
+                    <span class="ar">احجز موعداً</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <div class="hero-stat-num">4,200+</div>
+                <div class="hero-stat-label"><span class="en">Cars Repaired</span><span class="ar">سيارة تم
+                        إصلاحها</span></div>
+            </div>
+            <div class="hero-stat">
+                <div class="hero-stat-num">4.9★</div>
+                <div class="hero-stat-label"><span class="en">Google Rating</span><span class="ar">تقييم جوجل</span>
+                </div>
+            </div>
+            <div class="hero-stat">
+                <div class="hero-stat-num">24/7</div>
+                <div class="hero-stat-label"><span class="en">Always Open</span><span class="ar">متاح دائماً</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <div class="trust-strip">
+        <div class="trust-track">
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>ASE Certified Technicians</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>12-Month Repair Warranty</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>Free Diagnostic Scan</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>Towing Available 24/7</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>Same-Day Appointments</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>All Makes &amp; Models</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>No Hidden Fees</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>ASE Certified Technicians</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>12-Month Repair Warranty</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>Free Diagnostic Scan</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>Towing Available 24/7</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>Same-Day Appointments</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>All Makes &amp; Models</div>
+            <div class="trust-item en"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>No Hidden Fees</div>
+            <!-- AR -->
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>ميكانيكيون معتمدون ASE</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>ضمان إصلاح ١٢ شهراً</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>فحص تشخيصي مجاني</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>خدمة السحب ٢٤/٧</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>مواعيد في نفس اليوم</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>جميع الماركات والموديلات</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>بدون رسوم خفية</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>ميكانيكيون معتمدون ASE</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>ضمان إصلاح ١٢ شهراً</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>فحص تشخيصي مجاني</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>خدمة السحب ٢٤/٧</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>مواعيد في نفس اليوم</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>جميع الماركات والموديلات</div>
+            <div class="trust-item ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                </svg>بدون رسوم خفية</div>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <section class="section-pad" id="services">
+        <div style="max-width:1200px;margin:0 auto;">
+            <div class="reveal">
+                <div class="section-label"><span class="en">What We Do</span><span class="ar">ما نقدمه</span></div>
+                <h2 class="section-title"><span class="en">Every Repair,<br />Done Right.</span><span class="ar">كل
+                        إصلاح،<br />بشكل صحيح.</span></h2>
+                <p class="section-sub"><span class="en">From routine oil changes to complex engine rebuilds — our
+                        certified mechanics handle it all with speed and precision.</span><span class="ar">من تغيير
+                        الزيت الروتيني إلى إعادة بناء المحركات — يتعامل ميكانيكيونا المعتمدون مع كل شيء بسرعة
+                        ودقة.</span></p>
+            </div>
+            <div class="services-grid reveal reveal-delay-1">
+
+                <!-- Engine Diagnostics -->
+                <div class="service-card">
+                    <div class="service-card-bg"
+                        style="background-image:url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=800&q=70&auto=format&fit=crop')">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <line x1="12" y1="8" x2="12" y2="12" />
+                                <line x1="12" y1="16" x2="12.01" y2="16" />
+                            </svg></div>
+                        <div class="service-name"><span class="en">Engine Diagnostics</span><span class="ar">تشخيص
+                                المحرك</span></div>
+                        <div class="service-desc"><span class="en">Check engine light on? We pinpoint the exact issue
+                                fast with advanced OBD2 scanning — no guesswork.</span><span class="ar">هل أضاءت لمبة
+                                تحقق المحرك؟ نحدد المشكلة بدقة مع مسح OBD2 المتقدم — بدون تخمين.</span></div>
+                        <div class="service-price"><span class="en">→ Free Diagnostic Included</span><span class="ar">←
+                                تشخيص مجاني مشمول</span></div>
+                    </div>
+                </div>
+
+                <!-- Brake Repair -->
+                <div class="service-card">
+                    <div class="service-card-bg"
+                        style="background-image:url('https://images.unsplash.com/photo-1563720223185-11003d516935?w=800&q=70&auto=format&fit=crop')">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg></div>
+                        <div class="service-name"><span class="en">Brake Repair &amp; Pads</span><span class="ar">إصلاح
+                                الفرامل</span></div>
+                        <div class="service-desc"><span class="en">Squealing or grinding? Don't wait. We replace brake
+                                pads, rotors, and calipers — same day, every time.</span><span class="ar">صرير أو طحن؟
+                                لا تنتظر. نستبدل وسادات الفرامل والأقراص والكماشات — في نفس اليوم دائماً.</span></div>
+                        <div class="service-price"><span class="en">→ Starts at AED 320</span><span class="ar">← يبدأ من
+                                ٣٢٠ درهم</span></div>
+                    </div>
+                </div>
+
+                <!-- Oil Change -->
+                <div class="service-card">
+                    <div class="service-card-bg"
+                        style="background-image:url('https://images.unsplash.com/photo-1632823471565-1e33e45e73d8?w=800&q=70&auto=format&fit=crop')">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M12 2a10 10 0 100 20A10 10 0 0012 2zM6 12h6m0 0l-3-3m3 3l-3 3" />
+                            </svg></div>
+                        <div class="service-name"><span class="en">Oil Change &amp; Fluids</span><span class="ar">تغيير
+                                الزيت والسوائل</span></div>
+                        <div class="service-desc"><span class="en">Full synthetic oil change with a multi-point
+                                inspection. In and out in under 30 minutes.</span><span class="ar">تغيير زيت تخليقي كامل
+                                مع فحص متعدد النقاط. تنتهي في أقل من ٣٠ دقيقة.</span></div>
+                        <div class="service-price"><span class="en">→ Starts at AED 220</span><span class="ar">← يبدأ من
+                                ٢٢٠ درهم</span></div>
+                    </div>
+                </div>
+
+                <!-- Battery -->
+                <div class="service-card">
+                    <div class="service-card-bg"
+                        style="background-image:url('https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?w=800&q=70&auto=format&fit=crop')">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="7" width="20" height="14" rx="2" />
+                                <path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" />
+                                <line x1="12" y1="12" x2="12" y2="16" />
+                                <line x1="10" y1="14" x2="14" y2="14" />
+                            </svg></div>
+                        <div class="service-name"><span class="en">Battery &amp; Electrical</span><span
+                                class="ar">البطارية والكهرباء</span></div>
+                        <div class="service-desc"><span class="en">Car won't start? We test, replace, and install
+                                batteries on the spot. Alternator issues too.</span><span class="ar">السيارة لا تشتغل؟
+                                نفحص ونستبدل البطاريات في الحال. أيضاً مشاكل المولد.</span></div>
+                        <div class="service-price"><span class="en">→ Free Battery Test</span><span class="ar">← فحص
+                                بطارية مجاني</span></div>
+                    </div>
+                </div>
+
+                <!-- AC -->
+                <div class="service-card">
+                    <div class="service-card-bg"
+                        style="background-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=70&auto=format&fit=crop')">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M3 18v-6a9 9 0 0118 0v6" />
+                                <path d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3z" />
+                                <path d="M3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z" />
+                            </svg></div>
+                        <div class="service-name"><span class="en">AC &amp; Heating</span><span class="ar">التكييف
+                                والتدفئة</span></div>
+                        <div class="service-desc"><span class="en">Blowing hot air? We recharge AC systems, fix
+                                compressors, and restore climate control comfort.</span><span class="ar">هواء ساخن؟ نعيد
+                                شحن أنظمة التكييف ونصلح الضاغطات ونستعيد الراحة.</span></div>
+                        <div class="service-price"><span class="en">→ Starts at AED 350</span><span class="ar">← يبدأ من
+                                ٣٥٠ درهم</span></div>
+                    </div>
+                </div>
+
+                <!-- Tires -->
+                <div class="service-card">
+                    <div class="service-card-bg"
+                        style="background-image:url('https://images.unsplash.com/photo-1578847681504-3bf34d6d0b0f?w=800&q=70&auto=format&fit=crop')">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg></div>
+                        <div class="service-name"><span class="en">Tires &amp; Alignment</span><span class="ar">الإطارات
+                                والمحاذاة</span></div>
+                        <div class="service-desc"><span class="en">Flat tire? Uneven wear? We mount, balance, and align
+                                all tire brands. Roadside assistance available.</span><span class="ar">إطار مثقوب؟ تآكل
+                                غير منتظم؟ نركب ونوازن ونحاذي جميع الإطارات. خدمة الطريق متاحة.</span></div>
+                        <div class="service-price"><span class="en">→ Free Rotation w/ Service</span><span class="ar">←
+                                تدوير مجاني مع الخدمة</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="section-pad" id="why-us" style="background:var(--bg-card);border-top:1px solid var(--border);">
+        <div style="max-width:1200px;margin:0 auto;">
+            <div class="reveal">
+                <div class="section-label"><span class="en">Why Choose Us</span><span class="ar">لماذا تختارنا</span>
+                </div>
+                <h2 class="section-title"><span class="en">The Shop That Shows Up.</span><span class="ar">المتجر الذي
+                        يحضر.</span></h2>
+                <p class="section-sub"><span class="en">We've earned 4.9 stars by doing what other shops won't — being
+                        honest, fast, and available when you need us most.</span><span class="ar">حصلنا على ٤.٩ نجمة
+                        بفضل صدقنا وسرعتنا وتوافرنا عند الحاجة أكثر من أي متجر آخر.</span></p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card reveal reveal-delay-1">
+                    <div class="why-num">15+</div>
+                    <div class="why-label"><span class="en">Years in Business</span><span class="ar">سنة في
+                            الأعمال</span></div>
+                    <div class="why-sub"><span class="en">A trusted name in Dubai since 2009.</span><span class="ar">اسم
+                            موثوق في دبي منذ ٢٠٠٩.</span></div>
+                </div>
+                <div class="why-card reveal reveal-delay-2">
+                    <div class="why-num">60min</div>
+                    <div class="why-label"><span class="en">Avg. Repair Time</span><span class="ar">متوسط وقت
+                            الإصلاح</span></div>
+                    <div class="why-sub"><span class="en">Most repairs done while you wait.</span><span class="ar">معظم
+                            الإصلاحات تتم وأنت تنتظر.</span></div>
+                </div>
+                <div class="why-card reveal reveal-delay-3">
+                    <div class="why-num">100%</div>
+                    <div class="why-label"><span class="en">Price Transparency</span><span class="ar">شفافية في
+                            الأسعار</span></div>
+                    <div class="why-sub"><span class="en">Full quote before we touch anything.</span><span
+                            class="ar">عرض أسعار كامل قبل البدء.</span></div>
+                </div>
+                <div class="why-card reveal reveal-delay-3">
+                    <div class="why-num">12mo</div>
+                    <div class="why-label"><span class="en">Repair Guarantee</span><span class="ar">ضمان الإصلاح</span>
+                    </div>
+                    <div class="why-sub"><span class="en">All repairs warrantied 12 months / 20,000 km.</span><span
+                            class="ar">جميع الإصلاحات مضمونة ١٢ شهراً / ٢٠٠٠٠ كم.</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section-pad reviews-section" id="reviews">
+        <div style="max-width:1200px;margin:0 auto;">
+            <div class="reveal">
+                <div class="section-label"><span class="en">Google Reviews</span><span class="ar">تقييمات جوجل</span>
+                </div>
+                <h2 class="section-title"><span class="en">Drivers Trust Us.</span><span class="ar">السائقون يثقون
+                        بنا.</span></h2>
+                <p class="section-sub"><span class="en">Over 400 five-star reviews from real customers in Dubai. See why
+                        people keep coming back.</span><span class="ar">أكثر من ٤٠٠ تقييم بخمس نجوم من عملاء حقيقيين في
+                        دبي. اعرف لماذا يعودون مراراً.</span></p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card reveal reveal-delay-1">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text"><span class="en">"My car broke down at 11pm and they had a tech out within 40
+                            minutes. Fixed on the spot. I've never seen service like this in Dubai.
+                            Incredible!"</span><span class="ar">"تعطلت سيارتي الساعة ١١ مساءً وأرسلوا فنياً خلال ٤٠
+                            دقيقة. تم الإصلاح في الحال. لم أرَ خدمة مثل هذه في دبي. رائع!"</span></p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">JM</div>
+                        <div>
+                            <div class="reviewer-name"><span class="en">James M.</span><span class="ar">جيمس م.</span>
+                            </div>
+                            <div class="reviewer-meta"><span class="en">Verified Google Review · 2 weeks ago</span><span
+                                    class="ar">تقييم جوجل موثق · منذ أسبوعين</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-delay-2">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text"><span class="en">"Honest pricing. They told me another shop overcharged me
+                            for work I didn't need. Fixed the real issue for half the price. My go-to shop for
+                            life."</span><span class="ar">"أسعار صادقة. أخبروني أن متجراً آخر فرض عليّ رسوماً زائدة.
+                            أصلحوا المشكلة الحقيقية بنصف السعر. متجري الدائم."</span></p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">SR</div>
+                        <div>
+                            <div class="reviewer-name"><span class="en">Sarah R.</span><span class="ar">سارة ر.</span>
+                            </div>
+                            <div class="reviewer-meta"><span class="en">Verified Google Review · 1 month ago</span><span
+                                    class="ar">تقييم جوجل موثق · منذ شهر</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-delay-3">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text"><span class="en">"Brought my Land Cruiser for brakes, done in under an hour.
+                            They showed me everything replaced. That kind of transparency is rare in Dubai."</span><span
+                            class="ar">"أحضرت لاندكروزر للفرامل وانتهوا في أقل من ساعة. أرونني كل ما استبدلوه. هذه
+                            الشفافية نادرة في دبي."</span></p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">KA</div>
+                        <div>
+                            <div class="reviewer-name"><span class="en">Khalid A.</span><span class="ar">خالد ع.</span>
+                            </div>
+                            <div class="reviewer-meta"><span class="en">Verified Google Review · 3 weeks ago</span><span
+                                    class="ar">تقييم جوجل موثق · منذ ٣ أسابيع</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="reveal" style="margin-top:2.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;">
+                <div
+                    style="background:var(--bg-dark);border:1px solid var(--border);border-radius:6px;padding:1.2rem 1.8rem;display:flex;align-items:center;gap:1rem;">
+                    <div style="font-family:'Bebas Neue',cursive;font-size:3rem;color:var(--yellow);line-height:1;">4.9
+                    </div>
+                    <div>
+                        <div style="color:var(--yellow);font-size:1.1rem;letter-spacing:3px;">★★★★★</div>
+                        <div style="font-size:.78rem;color:var(--text-muted);margin-top:.2rem;"><span class="en">Based
+                                on 427 Google Reviews</span><span class="ar">بناءً على ٤٢٧ تقييم جوجل</span></div>
+                    </div>
+                </div>
+                <a href="https://wa.me/923295065343" target="_blank" rel="noopener" class="btn-primary"
+                    style="width:auto;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                    <span class="en">WhatsApp Us</span><span class="ar">واتساب</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking -->
+    <section class="section-pad booking-section" id="booking">
+        <div style="max-width:1200px;margin:0 auto;">
+            <div class="booking-inner">
+                <div>
+                    <div class="section-label reveal"><span class="en">Book a Service</span><span class="ar">احجز
+                            خدمة</span></div>
+                    <h2 class="section-title reveal"><span class="en">Get Your Car<br />Fixed Today.</span><span
+                            class="ar">أصلح سيارتك<br />اليوم.</span></h2>
+                    <p class="section-sub reveal"><span class="en">Fill out the form and we'll reply via WhatsApp within
+                            15 minutes to confirm your booking.</span><span class="ar">املأ النموذج وسنرد عبر واتساب
+                            خلال ١٥ دقيقة لتأكيد حجزك.</span></p>
+
+                    <div class="booking-info-badge reveal reveal-delay-1">
+                        <div class="badge-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="badge-label"><span class="en">WhatsApp Us Directly</span><span class="ar">واتساب
+                                    مباشرة</span></div>
+                            <div class="badge-sub"><span class="en">Chat with a mechanic: <strong
+                                        style="color:var(--text-primary)">+92 329 506 5343</strong> — 24/7.</span><span
+                                    class="ar">تحدث مع ميكانيكي: <strong style="color:var(--text-primary)">+٩٢ ٣٢٩ ٥٠٦
+                                        ٥٣٤٣</strong> — ٢٤/٧.</span></div>
+                        </div>
+                    </div>
+
+                    <div class="booking-info-badge reveal reveal-delay-2">
+                        <div class="badge-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="var(--orange)" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg></div>
+                        <div>
+                            <div class="badge-label"><span class="en">We Come to You</span><span class="ar">نأتي
+                                    إليك</span></div>
+                            <div class="badge-sub"><span class="en">Covering all of Dubai &amp; Sharjah. Stranded on
+                                    Sheikh Zayed Road? We dispatch immediately.</span><span class="ar">نغطي دبي والشارقة
+                                    بالكامل. عالق على شارع الشيخ زايد؟ نرسل فنياً فوراً.</span></div>
+                        </div>
+                    </div>
+
+                    <div class="booking-info-badge reveal reveal-delay-3">
+                        <div class="badge-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="var(--orange)" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg></div>
+                        <div>
+                            <div class="badge-label"><span class="en">No Charge Until Approved</span><span class="ar">لا
+                                    رسوم قبل الموافقة</span></div>
+                            <div class="badge-sub"><span class="en">We give you a full quote before any work begins. You
+                                    always have the final say.</span><span class="ar">نعطيك عرض أسعار كاملاً قبل البدء
+                                    بأي عمل. القرار النهائي دائماً بيدك.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="booking-form reveal reveal-delay-1">
+                    <div id="formWrapper">
+                        <div class="form-title"><span class="en">Request Service</span><span class="ar">طلب خدمة</span>
+                        </div>
+                        <div class="form-sub"><span class="en">We'll reply via WhatsApp within 15 minutes.</span><span
+                                class="ar">سنرد عبر واتساب خلال ١٥ دقيقة.</span></div>
+
+                        <div class="form-row two-col">
+                            <div class="form-group">
+                                <label><span class="en">First Name</span><span class="ar">الاسم الأول</span></label>
+                                <input type="text" id="fname" placeholder="John" />
+                            </div>
+                            <div class="form-group">
+                                <label><span class="en">Last Name</span><span class="ar">اسم العائلة</span></label>
+                                <input type="text" id="lname" placeholder="Smith" />
+                            </div>
+                        </div>
+                        <div class="form-row two-col">
+                            <div class="form-group">
+                                <label><span class="en">Phone / WhatsApp</span><span class="ar">الهاتف /
+                                        واتساب</span></label>
+                                <input type="tel" id="phone" placeholder="+971 50 000 0000" />
+                            </div>
+                            <div class="form-group">
+                                <label><span class="en">Email</span><span class="ar">البريد الإلكتروني</span></label>
+                                <input type="email" id="email" placeholder="john@email.com" />
+                            </div>
+                        </div>
+                        <div class="form-row two-col">
+                            <div class="form-group">
+                                <label><span class="en">Vehicle Year</span><span class="ar">سنة السيارة</span></label>
+                                <input type="text" id="year" placeholder="e.g. 2022" />
+                            </div>
+                            <div class="form-group">
+                                <label><span class="en">Make &amp; Model</span><span class="ar">الماركة
+                                        والموديل</span></label>
+                                <input type="text" id="make" placeholder="e.g. Toyota Camry" />
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><span class="en">Service Needed</span><span class="ar">الخدمة
+                                        المطلوبة</span></label>
+                                <select id="service">
+                                    <option value=""><span class="en">Select / اختر...</span></option>
+                                    <option value="Engine Diagnostics / تشخيص المحرك">Engine Diagnostics / تشخيص المحرك
+                                    </option>
+                                    <option value="Brake Repair / إصلاح الفرامل">Brake Repair / إصلاح الفرامل</option>
+                                    <option value="Oil Change / تغيير الزيت">Oil Change / تغيير الزيت</option>
+                                    <option value="Battery / Electrical / البطارية">Battery / Electrical / البطارية
+                                    </option>
+                                    <option value="AC / Heating / التكييف">AC / Heating / التكييف</option>
+                                    <option value="Tires & Alignment / الإطارات">Tires &amp; Alignment / الإطارات
+                                    </option>
+                                    <option value="Towing / Roadside / سحب">Towing / Roadside / سحب</option>
+                                    <option value="Other / أخرى">Other / أخرى</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><span class="en">Describe the Issue</span><span class="ar">وصف
+                                        المشكلة</span></label>
+                                <textarea id="issue" placeholder="Tell us what's happening..."></textarea>
+                            </div>
+                        </div>
+                        <div class="form-submit">
+                            <button type="button" class="btn-form" onclick="submitForm()">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"
+                                    style="flex-shrink:0">
+                                    <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                                </svg>
+                                <span class="en">Send via WhatsApp — Free</span><span class="ar">إرسال عبر واتساب —
+                                    مجاناً</span>
+                            </button>
+                            <div class="form-privacy"><span class="en">🔒 Your info is private. No spam.</span><span
+                                    class="ar">🔒 معلوماتك خاصة. لا رسائل مزعجة.</span></div>
+                        </div>
+                    </div>
+                    <div class="form-success" id="formSuccess">
+                        <div class="success-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#25D366"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                        </div>
+                        <div class="success-title"><span class="en">WhatsApp Opened!</span><span class="ar">تم فتح
+                                واتساب!</span></div>
+                        <div class="success-sub"><span class="en">Send the pre-filled message and we'll confirm your
+                                booking shortly.</span><span class="ar">أرسل الرسالة المعبأة وسنؤكد حجزك قريباً.</span>
+                        </div>
+                        <a href="https://wa.me/923295065343" target="_blank" rel="noopener" class="btn-primary"
+                            style="margin-top:.5rem;width:auto;padding:.85rem 1.8rem;background:var(--wa-green);">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>
+                            <span class="en">Open WhatsApp</span><span class="ar">افتح واتساب</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee -->
+    <div class="guarantee">
+        <h2><span class="en">12-Month Repair Guarantee — No Fine Print.</span><span class="ar">ضمان الإصلاح لمدة ١٢
+                شهراً — بدون شروط دقيقة.</span></h2>
+        <p><span class="en">Every repair is covered for 12 months or 20,000 km. If something's not right, we fix it
+                free. Period.</span><span class="ar">كل إصلاح مشمول بضمان ١٢ شهراً أو ٢٠٠٠٠ كم. إذا لم يكن صحيحاً، نصلحه
+                مجاناً.</span></p>
+        <a href="https://wa.me/923295065343" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            <span class="en">WhatsApp for Free Quote</span><span class="ar">واتساب للحصول على عرض مجاني</span>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div style="max-width:1200px;margin:0 auto;">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo"><span class="en">24/7 <span>Emergency</span><br />Mechanic</span><span
+                            class="ar">ميكانيكي <span>طوارئ</span><br />٢٤/٧</span></div>
+                    <p class="footer-tagline"><span class="en">Fast, honest, certified auto repair in Dubai. Available
+                            around the clock, every day.</span><span class="ar">إصلاح سيارات سريع وصادق ومعتمد في دبي.
+                            متاح على مدار الساعة كل يوم.</span></p>
+                </div>
+                <div>
+                    <div class="footer-heading"><span class="en">Services</span><span class="ar">الخدمات</span></div>
+                    <ul class="footer-links">
+                        <li><a href="#services"><span class="en">Engine Diagnostics</span><span class="ar">تشخيص
+                                    المحرك</span></a></li>
+                        <li><a href="#services"><span class="en">Brake Repair</span><span class="ar">إصلاح
+                                    الفرامل</span></a></li>
+                        <li><a href="#services"><span class="en">Oil Change</span><span class="ar">تغيير
+                                    الزيت</span></a></li>
+                        <li><a href="#services"><span class="en">Battery &amp; Electrical</span><span
+                                    class="ar">البطارية والكهرباء</span></a></li>
+                        <li><a href="#services"><span class="en">AC &amp; Heating</span><span class="ar">التكييف
+                                    والتدفئة</span></a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-heading"><span class="en">Company</span><span class="ar">الشركة</span></div>
+                    <ul class="footer-links">
+                        <li><a href="#why-us"><span class="en">Why Us</span><span class="ar">لماذا نحن</span></a></li>
+                        <li><a href="#reviews"><span class="en">Reviews</span><span class="ar">التقييمات</span></a></li>
+                        <li><a href="#booking"><span class="en">Book Appointment</span><span class="ar">حجز
+                                    موعد</span></a></li>
+                        <li><a href="#"><span class="en">Warranty Policy</span><span class="ar">سياسة الضمان</span></a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-heading"><span class="en">Contact</span><span class="ar">تواصل معنا</span></div>
+                    <ul class="footer-links">
+                        <li><a href="tel:+97142345678">+971 4 234 5678</a></li>
+                        <li><a href="https://wa.me/923295065343" target="_blank" rel="noopener"
+                                style="color:#25D366"><span class="en">WhatsApp Us</span><span
+                                    class="ar">واتساب</span></a></li>
+                        <li><a href="mailto:info@247mechanic.ae">info@247mechanic.ae</a></li>
+                        <li style="color:var(--text-muted);font-size:.85rem;margin-top:.3rem;line-height:1.8;">
+                            <span class="en">Al Quoz Industrial Area 3,<br />Dubai, UAE 🇦🇪</span>
+                            <span class="ar">منطقة القوز الصناعية ٣،<br />دبي، الإمارات 🇦🇪</span>
+                        </li>
+                    </ul>
+                    <div
+                        style="margin-top:1rem;font-family:'Barlow Condensed',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;color:var(--orange);">
+                        <span class="en">SUN–SAT: OPEN 24/7</span>
+                        <span class="ar" style="font-family:'Tajawal',sans-serif;letter-spacing:0;font-size:.88rem;">أحد
+                            – سبت: مفتوح ٢٤/٧</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copy"><span class="en">© 2025 24/7 Emergency Mechanic Dubai. All rights
+                        reserved.</span><span class="ar">© ٢٠٢٥ ميكانيكي طوارئ دبي. جميع الحقوق محفوظة.</span></div>
+                <div style="font-size:.75rem;color:#3a3530;"><span class="en">Proudly serving Dubai &amp; the
+                        UAE</span><span class="ar">بخدمة دبي والإمارات العربية المتحدة</span></div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile WhatsApp Float -->
+    <a href="https://wa.me/923295065343" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp Us">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+        <span class="en">WhatsApp Us</span><span class="ar">واتساب</span>
+    </a>
+
+    <script>
+        // ── Language Toggle ──
+        let isArabic = false;
+        function toggleLang() {
+            isArabic = !isArabic;
+            const html = document.documentElement;
+            const btn = document.getElementById('langToggle');
+            if (isArabic) {
+                html.setAttribute('lang', 'ar');
+                html.setAttribute('dir', 'rtl');
+                document.body.classList.add('is-arabic');
+                btn.textContent = 'EN';
+            } else {
+                html.setAttribute('lang', 'en');
+                html.setAttribute('dir', 'ltr');
+                document.body.classList.remove('is-arabic');
+                btn.textContent = 'عربي';
+            }
+        }
+
+        // ── Mobile Menu ──
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeMenu = document.getElementById('closeMenu');
+        hamburger.addEventListener('click', () => mobileMenu.classList.add('open'));
+        closeMenu.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        document.querySelectorAll('.mnl').forEach(l => l.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+        // ── Nav scroll ──
+        const nav = document.getElementById('mainNav');
+        window.addEventListener('scroll', () => {
+            nav.style.background = window.scrollY > 80 ? 'rgba(8,8,8,.97)' : 'rgba(14,14,14,.93)';
+        }, { passive: true });
+
+        // ── Scroll Reveal ──
+        const revealObserver = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                    revealObserver.unobserve(e.target);
+                }
+            });
+        }, { threshold: .1 });
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // ── WhatsApp Form Submit ──
+        function submitForm() {
+            const fname = document.getElementById('fname').value.trim();
+            const lname = document.getElementById('lname').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const year = document.getElementById('year').value.trim();
+            const make = document.getElementById('make').value.trim();
+            const service = document.getElementById('service').value;
+            const issue = document.getElementById('issue').value.trim();
+
+            if (!fname || !phone) {
+                alert(isArabic ? 'يرجى إدخال اسمك ورقم هاتفك على الأقل.' : 'Please enter at least your name and phone number.');
+                return;
+            }
+
+            const msg = isArabic
+                ? `مرحباً، أريد حجز خدمة:\n\n👤 الاسم: ${fname} ${lname}\n📞 الهاتف: ${phone}\n📧 البريد: ${email || 'غير محدد'}\n🚗 السيارة: ${year} ${make}\n🔧 الخدمة: ${service || 'غير محدد'}\n📝 المشكلة: ${issue || 'غير محدد'}`
+                : `Hello! I'd like to book a service:\n\n👤 Name: ${fname} ${lname}\n📞 Phone: ${phone}\n📧 Email: ${email || 'Not provided'}\n🚗 Vehicle: ${year} ${make}\n🔧 Service: ${service || 'Not selected'}\n📝 Issue: ${issue || 'Not described'}`;
+
+            const waURL = `https://wa.me/923295065343?text=${encodeURIComponent(msg)}`;
+            window.open(waURL, '_blank');
+
+            document.getElementById('formWrapper').style.display = 'none';
+            document.getElementById('formSuccess').classList.add('show');
+        }
+
+        // ── Stat counter animation ──
+        function animateCount(el, target, suffix) {
+            let start = 0;
+            const duration = 1500;
+            const step = (ts) => {
+                if (!start) start = ts;
+                const progress = Math.min((ts - start) / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3);
+                el.textContent = Math.floor(eased * target).toLocaleString() + suffix;
+                if (progress < 1) requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+        }
+
+        const statObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const nums = entry.target.querySelectorAll('.hero-stat-num');
+                    nums.forEach(num => {
+                        if (num.textContent.includes('4,200')) animateCount(num, 4200, '+');
+                    });
+                    statObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: .5 });
+        const heroStats = document.querySelector('.hero-stats');
+        if (heroStats) statObserver.observe(heroStats);
+    </script>
+</body>
+
+</html>
